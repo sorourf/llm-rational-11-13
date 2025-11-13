@@ -1,0 +1,25 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Configuration and environment
+python-dotenv>=1.0.0
+
+# Data handling and analysis
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+notebook>=6.5.0
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.31.0
+
+# Optional: Additional LLM providers
+# google-generativeai>=0.3.0
+# cohere>=4.0.0
